@@ -83,6 +83,7 @@
     "@theia/scm-extra": "1.66.0",
     "@theia/search-in-workspace": "1.66.0",
     "@theia/secondary-window": "1.66.0",
+    "@theia/spatial-ui": "1.66.0",
     "@theia/task": "1.66.0",
     "@theia/terminal": "1.66.0",
     "@theia/test": "1.66.0",
